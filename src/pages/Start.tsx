@@ -35,11 +35,16 @@ export default function Start() {
             </div>
           </Link>
           <div className="lift reveal reveal-delay-1" style={{ ...card, background: 'var(--paper-light)', border: '1px solid var(--line)' }}>
-            <div style={{ ...slot, background: '#E2DCCF', color: '#6B655C' }}>Screenshot folgt</div>
+            <div style={{ ...slot, background: '#E2DCCF', color: 'var(--ink)', flexDirection: 'column', gap: 6, fontFamily: 'var(--font-display)', fontWeight: 700 }}>
+              <div style={{ fontSize: 'clamp(30px, 3.4vw, 40px)', letterSpacing: -1 }}>0 € · 0 Abos</div>
+              <div style={{ fontSize: 'clamp(20px, 2.2vw, 26px)', color: 'var(--red)' }}>0 Mikrotransaktionen</div>
+            </div>
             <div style={{ padding: '22px 24px 26px', display: 'flex', flexDirection: 'column', gap: 8 }}>
               <div className="eyebrow" style={{ fontSize: 12 }}>APPS · KOSTENLOS · OFFLINE</div>
               <div style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 26 }}>ZeroApps</div>
-              <div style={{ fontSize: 16, lineHeight: 1.5, color: '#4A463F' }}>Tracker und Finanz-Apps ohne Abo, ohne Werbung. Deine Daten bleiben auf deinem Gerät.</div>
+              <div style={{ fontSize: 16, lineHeight: 1.5, color: '#4A463F' }}>
+                Zu viele Apps verstecken das Wichtigste hinter Abos und Mikrotransaktionen. Wir machen es andersrum: kostenlos, werbefrei, offline. Den Anfang machen eine Finanz-App und ein Fitness-Tracker. Deine Daten bleiben auf deinem Gerät.
+              </div>
             </div>
           </div>
           <div className="reveal reveal-delay-2" style={{ border: '2px dashed #BDB5A6', borderRadius: 6, padding: '28px 24px', display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 10, minHeight: 240 }}>
