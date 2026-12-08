@@ -1,6 +1,6 @@
 export default function Faelle() {
   return (
-    <section className="container" style={{ paddingTop: 56, paddingBottom: 120, display: 'flex', flexDirection: 'column', gap: 18 }}>
+    <section className="container intro" style={{ paddingTop: 56, paddingBottom: 120, display: 'flex', flexDirection: 'column', gap: 18 }}>
       <div className="eyebrow">OFFENE FÄLLE</div>
       <h1 style={{ margin: 0, fontFamily: 'var(--font-display)', fontSize: 'clamp(40px, 6vw, 72px)', lineHeight: 1.02, letterSpacing: -1.5 }}>
         Die Akten sind noch versiegelt.
