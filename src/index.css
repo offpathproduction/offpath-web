@@ -117,3 +117,19 @@ img, svg { display: block; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .intro > *, .reveal { opacity: 1 !important; transform: none !important; }
 }
+
+/* Große Spiel-Kachel: Bild links, Text rechts; auf schmalen Bildschirmen untereinander */
+.feature-card { display: grid !important; grid-template-columns: 1.15fr 1fr; min-height: 380px; }
+.feature-art { min-height: 260px; overflow: hidden; }
+.feature-art svg { display: block; transition: transform 0.6s ease; }
+.feature-card:hover .feature-art svg { transform: scale(1.03); }
+@media (max-width: 820px) { .feature-card { grid-template-columns: 1fr; } .feature-art { aspect-ratio: 16 / 10; } }
+
+/* Rote Fäden ziehen sich, sobald die Kachel ins Bild kommt */
+.faden path { stroke-dasharray: 320; stroke-dashoffset: 320; transition: stroke-dashoffset 1.4s cubic-bezier(.4,.1,.2,1); }
+.is-visible .faden path { stroke-dashoffset: 0; }
+.is-visible .faden path:nth-child(2) { transition-delay: 0.25s; }
+.is-visible .faden path:nth-child(3) { transition-delay: 0.5s; }
+.is-visible .faden path:nth-child(4) { transition-delay: 0.75s; }
+.is-visible .faden path:nth-child(5) { transition-delay: 1s; }
+@media (prefers-reduced-motion: reduce) { .faden path { stroke-dashoffset: 0 !important; } }
