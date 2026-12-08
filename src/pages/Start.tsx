@@ -46,7 +46,7 @@ export default function Start() {
             <div style={{ ...slot, aspectRatio: 'auto', padding: '34px 24px', background: '#E2DCCF', color: 'var(--ink)', flexDirection: 'column', alignItems: 'flex-start', gap: 2, fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 'clamp(26px, 3vw, 34px)', lineHeight: 1.15, letterSpacing: -0.5 }}>
               <span>Zero Kosten.</span>
               <span>Zero Abos.</span>
-              <span style={{ color: 'var(--red)' }}>Zero Haken.</span>
+              <span style={{ color: 'var(--red)' }}>ZeroApps.</span>
             </div>
             <div style={{ padding: '22px 24px 26px', display: 'flex', flexDirection: 'column', gap: 8 }}>
               <div style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 26 }}>ZeroApps</div>
