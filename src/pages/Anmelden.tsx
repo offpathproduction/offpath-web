@@ -23,11 +23,14 @@ export default function Anmelden() {
     setFehler('')
     const { error } = await supabase.auth.signInWithOtp({
       email,
-      options: { emailRedirectTo: `${window.location.origin}/konto` },
+      // Nur bestehende (eingeladene) Konten dürfen sich anmelden, neue werden nicht automatisch angelegt.
+      options: { emailRedirectTo: `${window.location.origin}/konto`, shouldCreateUser: false },
     })
     if (error) {
       setStatus('error')
-      setFehler(error.status === 429 ? 'Zu viele Versuche. Warte kurz und probier es dann noch mal.' : 'Das hat nicht geklappt. Prüf die Adresse und versuch es noch mal.')
+      setFehler(error.status === 429
+        ? 'Zu viele Versuche. Warte kurz und probier es dann noch mal.'
+        : 'Für diese Adresse gibt es noch kein Konto. OffPath ist gerade nur auf Einladung zugänglich.')
     } else {
       setStatus('sent')
     }
@@ -59,7 +62,7 @@ export default function Anmelden() {
               <LogoMark size={40} animate />
               <h1 style={{ margin: 0, fontFamily: 'var(--font-display)', fontSize: 34, letterSpacing: -0.5 }}>Anmelden</h1>
               <p style={{ margin: 0, fontSize: 16, lineHeight: 1.6, color: 'var(--muted)' }}>
-                Nur nötig, wenn du Fälle kaufst oder eine Runde eröffnest. Mitspieler brauchen kein Konto.
+                Gerade nur auf Einladung. Du hast eine bekommen? Dann gib hier deine E-Mail-Adresse ein.
               </p>
             </div>
 
